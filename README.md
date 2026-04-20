@@ -95,8 +95,8 @@ KNN-Classification/
 
 ## 📈 Model Performance
 
-- Best K Value: **(your value)**
-- Best Accuracy: **(your value)**
+- Best K Value: **1**
+- Best Accuracy: **1.0**
 
 ---
 
